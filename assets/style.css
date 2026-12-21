@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+:root { --sage:#78947a; --deep:#24452f; --cream:#f6f4ed; --ink:#26352a; }
+.stApp { background:linear-gradient(135deg,#f7f6ef 0%,#edf2e9 100%); color:var(--ink); font-family:'DM Sans',sans-serif; }
+h1,h2,h3 { font-family:'Playfair Display',serif !important; color:var(--deep); }
+[data-testid="stSidebar"] { background:#243f2d; }
+[data-testid="stSidebar"] * { color:#f6f4ed !important; }
+div[data-testid="stMetric"] { background:#fffdf8; border:1px solid #dce5d8; padding:16px; border-radius:16px; }
+.stButton>button { border-radius:12px; background:#426b4c; color:white; border:0; padding:.55rem 1rem; }
+.stButton>button:hover { background:#294b34; color:white; }
+.outfit-card { background:#fffdf8; border:1px solid #dce5d8; border-radius:18px; padding:18px; margin:10px 0; }
+.small-muted { color:#718174; font-size:.88rem; }
+.score { font-size:1.65rem; color:#315d3c; font-weight:700; }
